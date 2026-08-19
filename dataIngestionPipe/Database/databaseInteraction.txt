@@ -1,0 +1,19 @@
+To Interact with Database:
+In Terminal: psql -U postgres -d movierecommendationsystem
+Password: Sid006
+Then, Enter the SQL Querries
+
+To See all the Tables Present.
+Command: \dt
+Result: 
+movierecommendationsystem=# \dt
+             List of tables
+ Schema |    Name     | Type  |  Owner
+--------+-------------+-------+----------
+ public | genres      | table | postgres
+ public | movieCast   | table | postgres
+ public | movieCrew   | table | postgres
+ public | movieGenres | table | postgres
+ public | movies      | table | postgres
+ public | people      | table | postgres
+(6 rows)
